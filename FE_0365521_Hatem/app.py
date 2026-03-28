@@ -37,7 +37,7 @@ st.set_page_config(
     page_title="Movie Recommendation System",
     page_icon="🎬",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="collapsed",
 )
 
 
@@ -585,25 +585,6 @@ def render_admin_console(data: dict[str, pd.DataFrame]) -> None:
                 st.plotly_chart(fig, use_container_width=True)
 
 
-def render_sidebar(role: str) -> str:
-    st.sidebar.title("MovieMRS")
-    if role == "user":
-        st.sidebar.caption(f"Logged in as: {st.session_state['user']['name']}")
-        options = ["Dashboard", "Search and Rate", "Recommendations"]
-        current = st.session_state.get("page", "Dashboard")
-        page = st.sidebar.radio("Navigate", options, index=options.index(current) if current in options else 0)
-    else:
-        st.sidebar.caption("Logged in as: Admin")
-        options = ["Admin Console"]
-        current = st.session_state.get("page", "Admin Console")
-        page = st.sidebar.radio("Navigate", options, index=options.index(current) if current in options else 0)
-
-    st.session_state["page"] = page
-    if st.sidebar.button("Logout"):
-        logout()
-    return page
-
-
 apply_theme()
 initialize_session()
 data = load_data()
@@ -611,7 +592,7 @@ data = load_data()
 if st.session_state["role"] is None:
     render_landing()
 elif st.session_state["role"] == "user":
-    selected_page = render_sidebar("user")
+    selected_page = st.session_state.get("page", "Dashboard")
     if selected_page == "Dashboard":
         render_user_dashboard(data)
     elif selected_page == "Search and Rate":
@@ -619,7 +600,6 @@ elif st.session_state["role"] == "user":
     else:
         render_recommendations(data)
 elif st.session_state["role"] == "admin" and st.session_state["admin_authorized"]:
-    render_sidebar("admin")
     render_admin_console(data)
 else:
     logout()

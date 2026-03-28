@@ -40,6 +40,10 @@ def apply_theme() -> None:
             visibility: hidden;
         }
 
+        [data-testid="stSidebarCollapsedControl"] {
+            display: none;
+        }
+
         a[href^="#"] {
             display: none !important;
         }
