@@ -1,0 +1,27 @@
+movie_id,title,genre,year,description,average_rating,rating_count,total_views
+M001,Inception,"Sci-Fi,Action",2010,A skilled thief enters dreams to steal and plant ideas.,4.7,3,5
+M002,The Shawshank Redemption,"Drama",1994,Two imprisoned men build hope and friendship over decades.,4.9,2,4
+M003,Interstellar,"Sci-Fi,Drama",2014,A team travels through a wormhole to save humanity.,4.8,2,4
+M004,Parasite,"Thriller,Drama",2019,A poor family infiltrates a wealthy household with dangerous consequences.,4.6,2,3
+M005,Avengers Endgame,"Action,Adventure",2019,Heroes unite for one final battle to restore the universe.,4.5,2,4
+M006,La La Land,"Romance,Musical",2016,A musician and an actress chase dreams in Los Angeles.,4.3,1,2
+M007,Spirited Away,"Fantasy,Animation",2001,A young girl enters a magical world and fights to save her parents.,4.9,2,3
+M008,The Dark Knight,"Action,Crime",2008,Batman faces the Joker in Gotham City's darkest hour.,4.8,3,5
+M009,Dune,"Sci-Fi,Adventure",2021,A young nobleman must survive on a dangerous desert planet.,4.7,4,6
+M010,Coco,"Animation,Family",2017,A boy journeys into the Land of the Dead to uncover family history.,4.8,5,7
+M011,Whiplash,"Drama,Music",2014,A drummer faces intense pressure from a demanding instructor.,4.6,4,5
+M012,Get Out,"Thriller,Horror",2017,A weekend visit turns into a disturbing psychological nightmare.,4.5,4,6
+M013,Top Gun Maverick,"Action,Drama",2022,A veteran pilot returns to train a new generation of flyers.,4.7,5,8
+M014,Your Name,"Romance,Fantasy",2016,Two teenagers mysteriously swap bodies and search for each other.,4.8,4,6
+M015,The Grand Budapest Hotel,"Comedy,Drama",2014,A hotel concierge becomes involved in a crime and inheritance case.,4.4,3,4
+M016,Spider-Man Into the Spider-Verse,"Action,Animation",2018,A teenager joins other Spider heroes from different universes.,4.9,5,9
+M017,Little Women,"Drama,Romance",2019,Four sisters grow up and follow different dreams in changing times.,4.5,3,4
+M018,Mad Max Fury Road,"Action,Adventure",2015,Two rebels race across the wasteland to escape a tyrant.,4.6,4,7
+M019,Oppenheimer,"Drama,History",2023,A scientist faces the moral cost of helping create the atomic bomb.,4.8,5,8
+M020,Elemental,"Animation,Romance",2023,Two very different residents of Element City form an unexpected connection.,4.4,4,6
+M021,The Fall Guy,"Action,Comedy",2024,A stunt performer is pulled into a missing-person case tied to a movie set.,4.3,3,5
+M022,Inside Out 2,"Animation,Family",2024,New emotions arrive as Riley navigates life as a teenager.,4.7,5,9
+M023,Dune Part Two,"Sci-Fi,Adventure",2024,Paul Atreides rises among the Fremen and prepares for a larger war.,4.9,6,10
+M024,Mickey 17,"Sci-Fi,Drama",2025,A disposable worker is repeatedly regenerated during a risky space mission.,4.5,3,4
+M025,How to Train Your Dragon,"Fantasy,Adventure",2025,A young Viking forms an unexpected bond with a dragon and changes his world.,4.6,4,5
+M026,Sinners,"Thriller,Horror",2025,Twin brothers return home and become trapped in a growing nightmare.,4.4,3,4
